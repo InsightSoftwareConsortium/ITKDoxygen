@@ -29,6 +29,12 @@ mkdir -p ${BLD_DIR} && \
           -DBUILD_TESTING:BOOL=OFF \
           -DModule_ITKReview:BOOL=ON \
           -DModule_SimpleITKFilters=ON \
+          -DModule_HASI:BOOL=ON \
+          -DModule_RTK:BOOL=ON \
+          -DModule_Shape:BOOL=ON \
+          -DModule_TractographyTRX:BOOL=ON \
+          -DModule_Ultrasound:BOOL=ON \
+          -DModule_WebAssemblyInterface:BOOL=ON \
           -DModule_MGHIO:BOOL=ON \
           -DModule_GenericLabelInterpolator:BOOL=ON \
           -DModule_AdaptiveDenoising:BOOL=ON \
