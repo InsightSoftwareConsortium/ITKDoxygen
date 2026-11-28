@@ -73,6 +73,15 @@ mkdir -p ${BLD_DIR} && \
           -DModule_TotalVariation:BOOL=ON \
           -DModule_TwoProjectionRegistration:BOOL=ON \
           -DModule_VariationalRegistration:BOOL=ON \
+          -DModule_ITKIOPhilipsREC:BOOL=ON \
+          -DModule_ITKIODCMTK:BOOL=ON \
+          -DModule_ITKIOTransformMINC:BOOL=ON \
+          -DModule_ITKBridgeNumPy:BOOL=ON \
+          -DModule_ITKTBB:BOOL=ON \
+          -DModule_ITKFFTW:BOOL=ON \
+          -DITK_USE_FFTWD:BOOL=ON \
+          -DITK_USE_FFTWF:BOOL=ON \
+          -DITK_USE_SYSTEM_FFTW:BOOL=ON \
           ${SRC_DIR} && \
     cmake --build . --target Documentation && \
     cd ${BLD_DIR}/Utilities/Doxygen && \
