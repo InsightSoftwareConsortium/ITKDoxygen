@@ -15,6 +15,10 @@ RUN apt-get update && \
   libqt5opengl5-dev \
   libopencv-dev \
   python3 \
+  python3-dev \
+  python3-numpy \
+  libtbb-dev \
+  libfftw3-dev \
   perl \
   texlive-bibtex-extra \
   && apt-get clean
